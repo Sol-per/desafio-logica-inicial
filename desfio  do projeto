@@ -1,0 +1,3 @@
+git config --global user.name "sol-per"
+git config --global user.email "solpermen7@gmail.com"
+git config --global credential.helper store
